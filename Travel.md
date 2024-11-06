@@ -36,8 +36,7 @@ There are 2 main safety forms (.doc), which are accessible here: https://safety.
 Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
 * results in the form getting sent to ScienceFieldwork
-* It will go through the SGEAS office, probably Caitlin
-* And may be returned for editing
+* These forms will end up the SGEAS office, and may be returned for modification
 
 ## Links
 
