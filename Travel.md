@@ -1,6 +1,8 @@
 # Summary
 
 
+_These notes are working drafts created to facilitate and expedite administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources._
+
 [Locomotive/UniTravel](https://uom.locomotetmp.com/) allows you to book and/or log travel (the latter applies when booking are made externally). 
 
 _Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day_. [More information here](https://policy.unimelb.edu.au/MPF1300/) 
