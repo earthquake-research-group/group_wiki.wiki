@@ -2,14 +2,19 @@
 
 # Summary
 
-* Travel [see criteria below] requires trips to be logged
+Travel [see criteria below] requires trips to be logged
 
-- Staff do this via Locomotive
-- Students via 
+* Staff do this via Locomotive
+* Students via 
 
-* Fieldwork requires 2 forms to be submitted and approved
+Fieldwork [see criteria below]  requires 2 forms to be submitted and approved
 
 ## Travel
+
+
+
+
+## Fieldwork
 
 Note that Fieldwork does **NOT** include:
 
@@ -19,17 +24,12 @@ Note that Fieldwork does **NOT** include:
 - work integrated learning, including student placements in host workplaces
 
 
-## Fieldwork
-
-
 There are 2 main safety forms (.doc), which are accessible here: https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork
 
 * Health & Safety: Fieldwork plan
 * Health & Safety: Fieldwork risk assessment form
 
-
-
-Once completed Submit through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
+Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
 * results in the form getting sent to ScienceFieldwork
 * It will go through the SGEAS office, probably Caitlin
