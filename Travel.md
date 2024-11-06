@@ -2,18 +2,19 @@
 
 Travel [see criteria below] requires trips to be logged
 
-* Staff do this via Locomotive/UniTravel
-* Students do this via UniTravel [check this]
-
 Fieldwork [see criteria below]  requires 2 forms to be submitted and approved
 
 ## Travel
 
+Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day.
+
 Travel requires trips to be logged. 
 
-The University’s travel insurance covers all University business-related travel made in accordance with this policy.
+* Staff do this via Locomotive/UniTravel](https://uom.locomotetmp.com/)
+* Students do this via UniTravel [check this]
 
-Staff do this via [Locomote](https://uom.locomotetmp.com/)
+
+The University’s travel insurance covers all University business-related travel made in accordance with this policy.
 
 
 ## Fieldwork
