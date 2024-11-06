@@ -1,14 +1,15 @@
 # Fieldwork safety forms
 
-
-
-
 # Summary
 
-* Some travel [what are the criteria?] requires trips to be logged, for insurance purposes 
+* Travel [see criteria below] requires trips to be logged
+
 - Staff do this via Locomotive
 - Students via 
-* Fieldwork requires
+
+* Fieldwork requires 2 forms to be submitted and approved
+
+## Travel
 
 Note that Fieldwork does **NOT** include:
 
@@ -17,6 +18,8 @@ Note that Fieldwork does **NOT** include:
 - attendance at conferences
 - work integrated learning, including student placements in host workplaces
 
+
+## Fieldwork
 
 
 There are 2 main safety forms (.doc), which are accessible here: https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork
