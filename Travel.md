@@ -4,14 +4,18 @@
 
 Travel [see criteria below] requires trips to be logged
 
-* Staff do this via Locomotive
-* Students via 
+* Staff do this via Locomotive/UniTravel
+* Students do this via UniTravel [check this]
 
 Fieldwork [see criteria below]  requires 2 forms to be submitted and approved
 
 ## Travel
 
+Travel requires trips to be logged. 
 
+The University’s travel insurance covers all University business-related travel made in accordance with this policy.
+
+Staff do this via [Locomote](https://uom.locomotetmp.com/)
 
 
 ## Fieldwork
@@ -34,3 +38,9 @@ Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au]
 * results in the form getting sent to ScienceFieldwork
 * It will go through the SGEAS office, probably Caitlin
 * And may be returned for editing
+
+## Links
+
+[Student Travel and Transport Policy](https://policy.unimelb.edu.au/MPF1209/) - International travel, fieldwork and off campus activities
+
+[Staff Travel Policy](https://policy.unimelb.edu.au/MPF1300/) - International travel, fieldwork and off campus activities
