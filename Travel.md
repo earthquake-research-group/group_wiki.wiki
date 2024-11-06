@@ -1,11 +1,11 @@
 # Summary
 
 
-Locomotive/UniTravel allows you to book or log travel (the latter applies when booking are made externally). 
+[Locomotive/UniTravel](https://uom.locomotetmp.com/) allows you to book or log travel (the latter applies when booking are made externally). 
 
 _Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day_. [More information here](https://policy.unimelb.edu.au/MPF1300/) 
 
-If the travel involves fieldwork [see criteria below], 2 forms to be submitted and approved.
+If the travel involves __fieldwork__ (see definitions below), 2 additional forms need to be submitted and approved.
 
 ## Travel
 
@@ -30,7 +30,7 @@ __For students__:
 ## Fieldwork
 
 
-Fieldwork is practical work, including experiential learning and research, conducted by staff, students, and others in an external environment rather than in formal teaching environments, laboratories, workshops, or performance spaces controlled by the University, or the University’s partners.
+Fieldwork is practical work, including experiential learning and research, conducted by staff, students, and others in an external environment rather than in formal teaching environments, laboratories, workshops, or performance spaces controlled by the University, or the University’s partners [more information here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork).
 
 Note that Fieldwork does **NOT** include:
 
