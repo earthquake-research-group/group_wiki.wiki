@@ -1,5 +1,3 @@
-# Fieldwork safety forms
-
 # Summary
 
 Travel [see criteria below] requires trips to be logged
