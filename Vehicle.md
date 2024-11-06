@@ -1,5 +1,7 @@
 # Overview
 
+These notes are working drafts created to facilitate and expedite administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources.
+
 To register with Smartfleet, you need to fill out an application form and email to Darren Hocking:
 
 A copy of the form is available [here](https://github.com/melbourne-earthquake-science/group_wiki/blob/main/public_docs/smartfleet/Smartfleet-Application-Form.docx)
