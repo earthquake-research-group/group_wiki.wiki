@@ -1,7 +1,9 @@
 # Summary
 
 
-Locomotive/UniTravel allows you to book or log travel (the latter applies when booking are made externally). _Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day. [More information here](https://policy.unimelb.edu.au/MPF1300/) 
+Locomotive/UniTravel allows you to book or log travel (the latter applies when booking are made externally). 
+
+_Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day_. [More information here](https://policy.unimelb.edu.au/MPF1300/) 
 
 If the travel involves fieldwork [see criteria below], 2 forms to be submitted and approved.
 
