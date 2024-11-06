@@ -1,8 +1,8 @@
 # Summary
 
-Travel [see criteria below] requires trips to be logged
+Travel, except for same day trips, need to be logged. It can also be booked. This takes place through Locomotive/UniTravel.
 
-Fieldwork [see criteria below]  requires 2 forms to be submitted and approved
+If the travel involves fieldwork [see criteria below], 2 forms to be submitted and approved.
 
 ## Travel
 
