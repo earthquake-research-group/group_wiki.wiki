@@ -1,16 +1,14 @@
 # Overview
 
-To register with Smartfleet, you need to fill out and submit an application form:
+To register with Smartfleet, you need to fill out an application form and email to Darren Hocking:
 
-This repository contains a [copy of this form](https://github.com/melbourne-earthquake-science/group_wiki/blob/main/public_docs/smartfleet/Smartfleet-Application-Form.docx)
+A copy of the form is available [here](https://github.com/melbourne-earthquake-science/group_wiki/blob/main/public_docs/smartfleet/Smartfleet-Application-Form.docx)
  
-Once approved, you login via this portal with your Unimelb credentials:
+Once approved, you should be able to login via the portal with your Unimelb credentials:
 
 https://customer.smartfleetaustralia.com.au/Fleet/ASPX/SystemUser/UserLogin.aspx
 
 This should drop you into the "User" page where you can book the Hilux. You will need the registration (license plate) number. Registration details can be found here:
-
-
 
 Darren Hocking is the key staff member who oversees the vehicle management for Uni Vehicle used by SGEAS.
 
