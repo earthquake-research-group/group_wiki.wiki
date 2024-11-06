@@ -1,6 +1,7 @@
 # Summary
 
-Travel, except for same day trips, need to be logged. It can also be booked. This takes place through Locomotive/UniTravel.
+
+Locomotive/UniTravel allows you to book or log travel (the latter applies when booking are made externally). _Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day. [More information here](https://policy.unimelb.edu.au/MPF1300/) 
 
 If the travel involves fieldwork [see criteria below], 2 forms to be submitted and approved.
 
@@ -26,6 +27,9 @@ __For students__:
 
 ## Fieldwork
 
+
+Fieldwork is practical work, including experiential learning and research, conducted by staff, students, and others in an external environment rather than in formal teaching environments, laboratories, workshops, or performance spaces controlled by the University, or the University’s partners.
+
 Note that Fieldwork does **NOT** include:
 
 - inter-campus travel
@@ -34,10 +38,10 @@ Note that Fieldwork does **NOT** include:
 - work integrated learning, including student placements in host workplaces
 
 
-There are 2 main safety forms (.doc), which are accessible here: https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork
+There are 2 main safety forms (.doc), which are [accessible here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork)
 
-* Health & Safety: Fieldwork plan
-* Health & Safety: Fieldwork risk assessment form
+1. Health & Safety: Fieldwork plan
+2. Health & Safety: Fieldwork risk assessment form
 
 Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
