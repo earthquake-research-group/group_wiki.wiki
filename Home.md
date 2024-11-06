@@ -1,1 +1,6 @@
-Welcome to the group_wiki wiki!
+# Wiki Home
+Welcome to the Project Wiki!
+
+## Sections
+- [Travel](Getting-Started)
+
