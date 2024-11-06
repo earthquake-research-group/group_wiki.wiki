@@ -8,6 +8,12 @@ Once approved, you login via this portal with your Unimelb credentials:
 
 https://customer.smartfleetaustralia.com.au/Fleet/ASPX/SystemUser/UserLogin.aspx
 
+This should drop you into the "User" page where you can book the Hilux. You will need the registration (license plate) number. Registration details can be found here:
+
+
+
 Darren Hocking is the key staff member who oversees the vehicle management for Uni Vehicle used by SGEAS.
+
+
 
 ## Driving
