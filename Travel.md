@@ -16,9 +16,9 @@ __For staff__:
 
 Travel can be booked and logged via [Locomotive/UniTravel](https://uom.locomotetmp.com/)
 
-Alternatively, if bookings have been made with a credit card, use Locomotive/UniTravel to log the trip (click on the Log My Trip button)
+Alternatively, if bookings have been made with a credit card, use Locomotive/UniTravel to log the trip (click on the _Log My Trip_ button)
 
-If the trip is more than 5 consecutive nights, a travel diary need to be submitted. This is simply part of the 
+If the trip is more than 5 consecutive nights, a travel diary need to be submitted. This is just an additional part of the _Log My Trip_ webform.
 
 The University’s travel insurance covers all University business-related travel made in accordance with this policy.
 
