@@ -9,18 +9,18 @@ If the travel involves fieldwork [see criteria below], 2 forms to be submitted a
 Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day.
 
 
-For staff: 
+__For staff__: 
 
 Travel can be booked and logged via [Locomotive/UniTravel](https://uom.locomotetmp.com/)
 
-Alternatively, if bookings have been made with a a credit card, use Locomotive/UniTravel to log the trip (click on the Log My Trip button)
+Alternatively, if bookings have been made with a credit card, use Locomotive/UniTravel to log the trip (click on the Log My Trip button)
 
 If the trip is more than 5 consecutive nights, a travel diary need to be submitted. This is simply part of the 
 
 The University’s travel insurance covers all University business-related travel made in accordance with this policy.
 
 
-For students: 
+__For students__: 
 
 [need to check what this looks like]
 
