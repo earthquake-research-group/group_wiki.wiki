@@ -1,1 +1,1 @@
-Page maintained by the Melbourne Earthquake Science group. Email dsand@unimelb.edu.au
+Page maintained by the Melbourne Earthquake Science group. For information, contact dsand@unimelb.edu.au.
