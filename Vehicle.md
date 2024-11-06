@@ -8,4 +8,6 @@ Once approved, you login via this portal with your Unimelb credentials:
 
 https://customer.smartfleetaustralia.com.au/Fleet/ASPX/SystemUser/UserLogin.aspx
 
+Darren Hocking is the key staff member who oversees the vehicle management for Uni Vehicle used by SGEAS.
+
 ## Driving
