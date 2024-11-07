@@ -5,9 +5,10 @@ _These notes are working drafts created to facilitate and expedite administrativ
 
 [Locomotive/UniTravel](https://uom.locomotetmp.com/) allows you to book and/or log travel (the latter applies when booking are made externally). 
 
+If the travel involves __fieldwork__ (see definitions below)
 
-
-If the travel involves __fieldwork__ (see definitions below), 2 additional forms need to be submitted and approved.
+*  1-2 additional forms need to be submitted and approved by the _Fieldwork Leader_ (depending on the level of risk)
+* All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
 
 ## Travel
 
