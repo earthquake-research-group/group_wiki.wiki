@@ -1,6 +1,10 @@
-# Training
 
-Anything training or qualification related
+
+These are working notes created to help navigate administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources.
+
+# Summary
+
+Notes in anything training or qualification related
 
 ## First aid
 
