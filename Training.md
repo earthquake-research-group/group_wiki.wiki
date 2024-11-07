@@ -10,7 +10,7 @@ Notes for anything training or qualification related, e.g.
 * Manual Handling
 * PPE
 * Chemical Management
-* 4WD
+* Driving/4WD
 * CFA: Bushfire Safety for Workers
 
 
