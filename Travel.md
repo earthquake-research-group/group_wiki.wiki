@@ -4,7 +4,7 @@ _These are working notes created to help navigate administrative processes at th
 # Summary
 
 
-Travel is mainly handled through [Locomotive/UniTravel](https://uom.locomotetmp.com/). This allows you to book and/or log travel (the latter applies when booking are made externally). 
+Travel is mainly handled through [Locomotive/UniTravel](https://uom.locomotetmp.com/). This allows you to book and/or log travel (the latter applies when booking are made externally). Logging travel is essential in order to be covered by the University insurance. 
 
 ## Travel
 
@@ -25,7 +25,7 @@ The University’s travel insurance covers all University business-related trave
 
 __For students__: 
 
-[need to check what this looks like]
+Travel is logged through the student insurance portal. [Further information](https://students.unimelb.edu.au/student-support/advice-and-help/insurance/travel-insurance).
 
  
 
