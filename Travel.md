@@ -1,14 +1,16 @@
+_These are working notes created to help navigate administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources._
+
+
 # Summary
 
+Travel and fieldwork are different, although potential related activities. These notes describe what you need to do in order to travel, and in order to conduct fieldwork. 
 
-_These notes are working drafts created to facilitate and expedite administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources._
+Travel is mainly handled through [Locomotive/UniTravel](https://uom.locomotetmp.com/). This allows you to book and/or log travel (the latter applies when booking are made externally). 
 
-[Locomotive/UniTravel](https://uom.locomotetmp.com/) allows you to book and/or log travel (the latter applies when booking are made externally). 
+If undertaking fieldwork (see definitions below)
 
-If the travel involves __fieldwork__ (see definitions below)
-
-*  1-2 additional forms need to be submitted and approved by the _Fieldwork Leader_ (depending on the level of risk)
-* All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
+*  Additional forms need to be submitted and approved by the _Fieldwork Leader_ (depending on the level of risk)
+*  All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
 
 ## Travel
 
@@ -54,8 +56,14 @@ Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au]
 * results in the form getting sent to ScienceFieldwork
 * These forms will end up the SGEAS office, and may be returned for modification
 
+All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
+
+Note that a version of each of these forms has been saved in this repository (although not guaranteed to be up to date). 
+
 ## Links
 
 [Student Travel and Transport Policy](https://policy.unimelb.edu.au/MPF1209/) - International travel, fieldwork and off campus activities
 
 [Staff Travel Policy](https://policy.unimelb.edu.au/MPF1300/) - International travel, fieldwork and off campus activities
+
+## Definitions
