@@ -1,6 +1,6 @@
 _These are working notes created to help navigate administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources._
 
-A more comprehensive fieldwork guide is [available through share point}(https://unimelbcloud.sharepoint.com/teams/ScienceOHSResources/Shared%20Documents/Forms/AllItems.aspx?id=%2Fteams%2FScienceOHSResources%2FShared%20Documents%2FFieldwork%2FFoS%20Fieldwork%20Safety%20Advice%20v6%2E14%2Epdf&parent=%2Fteams%2FScienceOHSResources%2FShared%20Documents%2FFieldwork). A static version has been [saved in this repository]().
+A more comprehensive fieldwork guide is [available through share point](https://unimelbcloud.sharepoint.com/teams/ScienceOHSResources/Shared%20Documents/Forms/AllItems.aspx?id=%2Fteams%2FScienceOHSResources%2FShared%20Documents%2FFieldwork%2FFoS%20Fieldwork%20Safety%20Advice%20v6%2E14%2Epdf&parent=%2Fteams%2FScienceOHSResources%2FShared%20Documents%2FFieldwork). A static version has been [saved in this repository](https://github.com/melbourne-earthquake-science/group_wiki/blob/main/docs_resources/FoS%20Fieldwork%20Safety%20Advice%20v6.14.pdf).
 
 
 ## Summary
