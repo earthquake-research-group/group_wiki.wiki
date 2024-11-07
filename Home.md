@@ -5,5 +5,6 @@ Welcome to the Project Wiki!
 - [Travel](Travel)
 - [Vehicle](Vehicle)
 - [Themis](Themis)
+- [HR](HR)
 - [Contacts](Contacts)
 
