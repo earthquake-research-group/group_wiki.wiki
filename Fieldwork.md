@@ -7,7 +7,7 @@ A more comprehensive fieldwork guide is [available through share point](https://
 
 Fieldwork involves practical, hands-on learning and research conducted outside the University’s formal environments, such as classrooms or labs. It does not include activities like inter-campus travel, off-site meetings, or student placements. For fieldwork with medium to high risk, a Fieldwork Plan and Risk Assessment Form must be completed and submitted to the Science Fieldwork team at science-fieldwork@unimelb.edu.au, with all participants also required to complete a Health & Safety Medical Questionnaire for off-campus activities.
 
-## Proceedure
+## Definitions
 
 Fieldwork is practical work, including experiential learning and research, conducted by staff, students, and others in an external environment rather than in formal teaching environments, laboratories, workshops, or performance spaces controlled by the University, or the University’s partners [more information here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork).
 
@@ -18,6 +18,8 @@ Note that Fieldwork does **NOT** include:
 - attendance at conferences
 - work integrated learning, including student placements in host workplaces
 
+
+## How-to
 
 There are 2 main safety forms (.doc), which are [accessible here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork). 
 
