@@ -33,40 +33,7 @@ __For students__:
 
 [need to check what this looks like]
 
-## Fieldwork
-
-
-Fieldwork is practical work, including experiential learning and research, conducted by staff, students, and others in an external environment rather than in formal teaching environments, laboratories, workshops, or performance spaces controlled by the University, or the University’s partners [more information here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork).
-
-Note that Fieldwork does **NOT** include:
-
-- inter-campus travel
-- meetings off-site
-- attendance at conferences
-- work integrated learning, including student placements in host workplaces
-
-
-There are 2 main safety forms (.doc), which are [accessible here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork). 
-
-1. Fieldwork plan
-2. Fieldwork risk assessment form
-
-
-The fieldwork risk assessment form is only required of the fieldwork activity has a medium to high inherent risk. This is the risk matrix:
-
-[[https://github.com/melbourne-earthquake-science/group_wiki/blob/main/media_images/risk_assement_matrix.png|alt=octocat]]
-
-
-
-
-Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
-
-* results in the form getting sent to ScienceFieldwork
-* These forms will end up the SGEAS office, and may be returned for modification
-
-All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
-
-Note that a version of each of these forms has been saved in this repository (although not guaranteed to be up to date). 
+ 
 
 ## Links
 
