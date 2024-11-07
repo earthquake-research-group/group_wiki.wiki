@@ -4,24 +4,23 @@ _These are working notes created to help navigate administrative processes at th
 
 # Summary
 
-Notes for anything training or qualification related
+Notes for anything training or qualification related, e.g.
 
-First Aid Training
+* First Aid Training
+* Manual Handling
+* PPE
+* Chemical Management
+* 4WD
+* CFA: Bushfire Safety for Workers
 
 
-Other Training
-
-Manual Handling, PPE, Animal Ethics, Chemical Management, 4WD, CFA: Bushfire Safety for Workers and other
-training is also required if relevant to the field research being undertaken. Speak to your supervisor if you think
-this is relevant to you.
 
 ## First aid
 
-For fieldwork, At least one person on each excursion/field trip should have level 2 first aid training. The number of first aiders
+For fieldwork, at least one person on each excursion/field trip should have level 2 first aid training. The number of first aiders
 required increases with the number of participants. See UoM Fieldwork OHS Guidelines. 
 
 Level 2 First Aid means completing the The Provide First Aid course – (HLTAID003) 
-
 
 * Must be recompleted every 3 years.
 
