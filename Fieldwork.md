@@ -23,13 +23,12 @@ There are 2 main safety forms (.doc), which are [accessible here](https://safety
 1. Fieldwork plan
 2. Fieldwork risk assessment form
 
-
 The fieldwork risk assessment form is only required of the fieldwork activity has a medium to high inherent risk. This is the risk matrix:
 
 [[https://github.com/melbourne-earthquake-science/group_wiki/blob/main/media_images/risk_assement_matrix.png|alt=octocat]]
 
 
-
+Note that the Fieldwork risk assessment form is _task based_, meaning that a form can be reused for similar fieldwork. In contrast, unique Fieldwork plan needs to be developed for each trip. When submitting a Fieldwork plan, attach the Fieldwork risk assessment form when you submit. 
 
 Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
@@ -39,3 +38,16 @@ Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au]
 All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
 
 Note that a version of each of these forms has been saved in this repository (although not guaranteed to be up to date).
+
+
+## First aiders
+
+The ratio is 1 first aider per 10 participants (check this though!)
+
+## Equipment
+
+For fieldwork SGEAS has:
+
+* First aid kits with a sign out sheet
+* Satellite phones
+* Garmin inReach devices
