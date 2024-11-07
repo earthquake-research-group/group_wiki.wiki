@@ -46,10 +46,13 @@ Note that Fieldwork does **NOT** include:
 - work integrated learning, including student placements in host workplaces
 
 
-There are 2 main safety forms (.doc), which are [accessible here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork)
+There are 2 main safety forms (.doc), which are [accessible here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork). 
 
-1. Health & Safety: Fieldwork plan
-2. Health & Safety: Fieldwork risk assessment form
+1. Fieldwork plan
+2. Fieldwork risk assessment form
+
+
+The fieldwork risk assessment form is only required of the fieldwork activity has a medium to high inherent risk. 
 
 Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
