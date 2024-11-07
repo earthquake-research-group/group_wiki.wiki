@@ -4,9 +4,9 @@ _These are working notes created to help navigate administrative processes at th
 
 # Summary
 
-University core compliance modules, health and safety hazard based training, and face-to-face sessions are available through the University's training platform TrainME. All staff, students (including undergraduates), and individuals with IT access can log into TrainME using their single sign on credentials.
+University core compliance modules, health and safety hazard based training, and face-to-face sessions are available through the University's training platform TrainME. All staff, students (including undergraduates), and individuals with IT access can log into TrainME using their single sign on credentials. 
 
-Other courses are available for enrollment via TrainME, but the course is undertaken face-to-face.
+Other courses are available for enrollment via TrainME, but the course is undertaken face-to-face. [Further information](https://safety.unimelb.edu.au/safety-topics/Training-and-Induction/training)
 
 
 This page contains summary notes for anything training or qualification related, e.g.
