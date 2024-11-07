@@ -4,7 +4,12 @@ _These are working notes created to help navigate administrative processes at th
 
 # Summary
 
-Notes for anything training or qualification related, e.g.
+University core compliance modules, health and safety hazard based training, and face-to-face sessions are available through the University's training platform TrainME. All staff, students (including undergraduates), and individuals with IT access can log into TrainME using their single sign on credentials.
+
+Other courses are available for enrollment via TrainME, but the course is undertaken face-to-face.
+
+
+This page contains summary notes for anything training or qualification related, e.g.
 
 * First Aid Training
 * Manual Handling
