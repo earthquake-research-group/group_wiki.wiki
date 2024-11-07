@@ -1,6 +1,7 @@
+These are working notes created to help navigate administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources.
+
 # Overview
 
-_These notes are working drafts created to facilitate and expedite administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources._
 
 To register with Smartfleet, you need to fill out an application form and email to Darren Hocking:
 
