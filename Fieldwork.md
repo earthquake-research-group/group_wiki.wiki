@@ -31,9 +31,9 @@ The fieldwork risk assessment form is only required of the fieldwork activity ha
 [[https://github.com/melbourne-earthquake-science/group_wiki/blob/main/media_images/risk_assement_matrix.png|alt=octocat]]
 
 
-Note that the Fieldwork risk assessment form is _task based_, meaning that a form can be reused for similar fieldwork. In contrast, unique Fieldwork plan needs to be developed for each trip. When submitting a Fieldwork plan, attach the Fieldwork risk assessment form when you submit. 
+Note that the Fieldwork risk assessment form is _task based_, meaning that a form can be reused for similar types of fieldwork. In contrast, a unique Fieldwork plan needs to be developed for each trip. When submitting a Fieldwork plan, attach the Fieldwork risk assessment form. 
 
-Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
+Submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
 * results in the form getting sent to ScienceFieldwork
 * These forms will end up the SGEAS office, and may be returned for modification
@@ -45,7 +45,7 @@ Note that a version of each of these forms has been saved in this repository (al
 
 ## First aiders
 
-The ratio is 1 first aider per 10 participants (check this though!)
+At least one person on each excursion/field trip should have level 2 first aid training. The ratio is 1 first aider per 10 participants (check this though!)
 
 ## Equipment
 
