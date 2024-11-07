@@ -2,7 +2,7 @@
 Welcome to the Project Wiki!
 
 ## Sections
-- [Travel](Travel)
+- [Travel and Fieldwork](Travel and Fieldwork)
 - [Vehicle](Vehicle)
 - [Training](Training)
 - [Themis](Themis)
