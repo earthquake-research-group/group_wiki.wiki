@@ -9,7 +9,7 @@ Travel is mainly handled through [Locomotive/UniTravel](https://uom.locomotetmp.
 ## Travel
 
 
-_Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day_. [More information here](https://policy.unimelb.edu.au/MPF1300/) 
+_Travel and business-related travel means travel undertaken for University business on the University’s behalf, whether within Australia or internationally, but does not include travel in which the employee reasonably expects to return to work within the same day_. [Further information](https://policy.unimelb.edu.au/MPF1300/) 
 
 
 __For staff__: 
