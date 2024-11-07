@@ -52,7 +52,9 @@ There are 2 main safety forms (.doc), which are [accessible here](https://safety
 2. Fieldwork risk assessment form
 
 
-The fieldwork risk assessment form is only required of the fieldwork activity has a medium to high inherent risk. 
+The fieldwork risk assessment form is only required of the fieldwork activity has a medium to high inherent risk. This is the risk matrix:
+
+[[https://github.com/melbourne-earthquake-science/group_wiki/blob/main/img/octocat.png|alt=octocat]]
 
 Once completed, submit these forms to through [science-fieldwork@unimelb.edu.au](mailto:science-fieldwork@unimelb.edu.au)
 
