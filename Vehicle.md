@@ -3,6 +3,8 @@ _These are working notes created to help navigate administrative processes at th
 # Overview
 
 
+# Register
+
 To register with Smartfleet, you need to fill out an application form and email to Darren Hocking:
 
 A copy of the form is available [here](https://github.com/melbourne-earthquake-science/group_wiki/blob/main/public_docs/smartfleet/Smartfleet-Application-Form.docx)
@@ -15,6 +17,12 @@ This should drop you into the "User" page where you can book the Hilux. You will
 
 Darren Hocking is the key staff member who oversees the vehicle management for Uni Vehicle used by SGEAS.
 
+# Make a booking
 
 
-## Driving
+We have 1 set of Hilux Keys ourselves (see Dave Belton), and the School has one set. 
+
+To complete the booking post-trip, you’ll need to note the start and end km on the odometer. The manual logbook is used as an additional register, but is not required to complete the booking – just the online part of the process is [notes from Abe Jones].
+
+
+## Driving notes
