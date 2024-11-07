@@ -1,4 +1,8 @@
-## Fieldwork
+_These are working notes created to help navigate administrative processes at the University of Melbourne. Please do not consider any information here as authoritative or final. For accurate and up-to-date information, always refer to the official University of Melbourne documentation and resources._
+
+
+
+## Summary
 
 
 Fieldwork is practical work, including experiential learning and research, conducted by staff, students, and others in an external environment rather than in formal teaching environments, laboratories, workshops, or performance spaces controlled by the University, or the University’s partners [more information here](https://safety.unimelb.edu.au/safety-topics/other-safety-topics/Fieldwork).
