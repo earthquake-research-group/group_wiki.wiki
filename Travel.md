@@ -3,14 +3,8 @@ _These are working notes created to help navigate administrative processes at th
 
 # Summary
 
-Travel and fieldwork are different, although potential related activities. These notes describe what you need to do in order to travel, and in order to conduct fieldwork. 
 
 Travel is mainly handled through [Locomotive/UniTravel](https://uom.locomotetmp.com/). This allows you to book and/or log travel (the latter applies when booking are made externally). 
-
-If undertaking fieldwork (see definitions below)
-
-*  Additional forms need to be submitted and approved by the _Fieldwork Leader_ (depending on the level of risk)
-*  All participants need to fill in a [Health & Safety: Medical questionnaire for off campus activities](https://safety.unimelb.edu.au/__data/assets/word_doc/0005/4591382/health-and-safety-medical-questionnaire-for-off-campus-activities.docx)
 
 ## Travel
 
