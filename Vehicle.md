@@ -19,10 +19,15 @@ Darren Hocking is the key staff member who oversees the vehicle management for U
 
 # Make a booking
 
+* Bookings are managed via smart fleet. 
 
 We have 1 set of Hilux Keys ourselves (see Dave Belton), and the School has one set. 
 
-To complete the booking post-trip, you’ll need to note the start and end km on the odometer. The manual logbook is used as an additional register, but is not required to complete the booking – just the online part of the process is [notes from Abe Jones].
+To complete the booking post-trip, you’ll need to note the start and end odometer (kms) reading and time. Darren advises taking a photo at each end of the trip.
+
+The manual logbook is used as an additional register, but is not required to complete the smart fleet booking – just the online part of the process is [notes from Abe Jones].
 
 
-## Driving notes
+# Driving notes
+
+Roadside assist is managed via ... [need to che, not smartfleet]
