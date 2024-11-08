@@ -21,7 +21,7 @@ Darren Hocking is the key staff member who oversees the vehicle management for U
 
 * Bookings are managed via smart fleet. 
 
-We have 1 set of Hilux Keys ourselves (see Dave Belton), and the School has one set. 
+We have 1 set of Hilux Keys ourselves (see Dave or Dan), and the school has one set. 
 
 To complete the booking post-trip, you’ll need to note the start and end odometer (kms) reading and time. Darren advises taking a photo at each end of the trip.
 
