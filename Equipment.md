@@ -76,9 +76,8 @@ Use of drone required A remotely piloted aircraft (RPA) operator accreditation.
 - **Data Offload**: Remove the SD card and transfer images for post-processing. With RTK, images are already georeferenced.
 - **Power Down**: Turn off the drone, controller, and RTK base station, then stow safely.
 
----
 
-This detailed guide ensures safe and accurate DJI Phantom RTK drone survey operations.
+
 
 
 # GPR
