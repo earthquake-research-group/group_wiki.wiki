@@ -1,6 +1,3 @@
-# Notes on MES Equipment
-
-
 # DJI Drone
 
 [User manual]:(https://dl.djicdn.com/downloads/phantom_4/en/Phantom_4_User_Manual_en_v1.0.pdf) 
