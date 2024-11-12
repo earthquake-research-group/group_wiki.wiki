@@ -2,11 +2,21 @@
 
 # DJI Drone
 
-User manual: 
+[User manual]:(https://dl.djicdn.com/downloads/phantom_4/en/Phantom_4_User_Manual_en_v1.0.pdf) 
 
 ## Regulations restrictions
 
-## Quick guide:
+You must get an operator accreditation if you fly for business or as part of your job, including, research and development. Obtaining your accreditation is: free, online, valid for 3 years. See (CASA website for details)[https://www.casa.gov.au/drones/operator-accreditation-certificate/get-your-operator-accreditation#Renewyouraccreditation] 
+
+You must follow the:
+
+* [drone safety rules](https://www.casa.gov.au/knowyourdrone/drone-rules) that apply to all [types of drones](https://www.casa.gov.au/node/16376)
+
+* standard operating conditions for micro and excluded category RPA.
+
+Use of drone required A remotely piloted aircraft (RPA) operator accreditation. 
+
+## Drone survey quick guide:
 
 ### 1. Initial Setup and Basemap Loading
 - **Connect RC to Wi-Fi**: Start by connecting the remote controller (RC) screen to Wi-Fi to load basemaps for your survey area.
