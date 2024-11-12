@@ -2,6 +2,12 @@
 
 [Online sser manual](https://dl.djicdn.com/downloads/phantom_4/en/Phantom_4_User_Manual_en_v1.0.pdf) 
 
+## How to Update Drone Software
+[How to Update Drone.pdf](https://github.com/user-attachments/files/17710787/How.to.Update.Drone.pdf)
+
+## How to Register Drone (Current Registration Expires xx/xx/xx)
+[How to Register Drone.pdf](https://github.com/user-attachments/files/17710786/How.to.Register.Drone.pdf)
+
 ## Regulations restrictions
 
 You must get an operator accreditation if you fly for business or as part of your job, including, research and development. Obtaining your accreditation is: free, online, valid for 3 years. See [CASA website for details](https://www.casa.gov.au/drones/operator-accreditation-certificate)
