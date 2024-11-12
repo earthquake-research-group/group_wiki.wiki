@@ -8,5 +8,6 @@ Welcome to the Project Wiki!
 - [Training](Training)
 - [Themis](Themis)
 - [HR](HR)
+- [Equipment](Equipment)
 - [Contacts](Contacts)
 
