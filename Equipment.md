@@ -1,10 +1,10 @@
-# DJI Drone
+# DJI Phantom 4 drone
 
-[User manual](https://dl.djicdn.com/downloads/phantom_4/en/Phantom_4_User_Manual_en_v1.0.pdf) 
+[Online sser manual](https://dl.djicdn.com/downloads/phantom_4/en/Phantom_4_User_Manual_en_v1.0.pdf) 
 
 ## Regulations restrictions
 
-You must get an operator accreditation if you fly for business or as part of your job, including, research and development. Obtaining your accreditation is: free, online, valid for 3 years. See (CASA website for details)[https://www.casa.gov.au/drones/operator-accreditation-certificate/get-your-operator-accreditation#Renewyouraccreditation] 
+You must get an operator accreditation if you fly for business or as part of your job, including, research and development. Obtaining your accreditation is: free, online, valid for 3 years. See [CASA website for details](https://www.casa.gov.au/drones/operator-accreditation-certificate)
 
 You must follow the:
 
