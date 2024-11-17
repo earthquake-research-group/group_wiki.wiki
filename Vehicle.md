@@ -17,15 +17,12 @@ This should drop you into the "User" page where you can book the Hilux. You will
 
 Darren Hocking is the key staff member who oversees the vehicle management for Uni Vehicle used by SGEAS.
 
-# Make a booking
+# Booking process
 
-* Bookings are managed via smart fleet. 
-
-We have 1 set of Hilux Keys ourselves (see Dave or Dan), and the school has one set. 
-
-To complete the booking post-trip, you’ll need to note the start and end odometer (kms) reading and time. Darren advises taking a photo at each end of the trip.
-
-The manual logbook is used as an additional register, but is not required to complete the smart fleet booking – just the online part of the process is [notes from Abe Jones].
+* Bookings are managed via smart fleet. https://www.smartfleetaustralia.com.au
+* Go to `pool vehicle booking login`
+* To complete the booking post-trip, you’ll need to note the start and end odometer (kms) reading and time. Darren advises taking a photo at each end of the trip.
+* The manual logbook is used as an additional register, but is not required to complete the smart fleet booking – just the online part of the process is [notes from Abe Jones].
 
 
 # Driving notes
