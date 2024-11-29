@@ -4,7 +4,7 @@
 * All participants need to be able to communicate their concerns
 * It is the leader's role to try to address these
 
-## Learnings
+## Learnings / ideas
 
 * Before leaving, the leader should schedule a meeting
 * Try to use this as a opportunity to share expectations around travel and schedules and responsibilities
