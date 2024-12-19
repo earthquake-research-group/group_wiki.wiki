@@ -13,6 +13,6 @@ The basic steps for a credit card expense report are
 1. [[Log in to Themis](https://themis.unimelb.edu.au/)](https://themis.unimelb.edu.au/).
 2. From your Main Menu > UOM STAFF SELF SERVICE > IEXPENSES > IEXPENSES HOME
 3. In your Expenses Home page > CREATE EXPENSE REPORT
-4. Fill in requited information, following the next buttons
+4. Fill in required information, following the next buttons
 
 
