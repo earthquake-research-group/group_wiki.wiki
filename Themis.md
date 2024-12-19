@@ -15,4 +15,6 @@ The basic steps for a credit card expense report are
 3. In your Expenses Home page > CREATE EXPENSE REPORT
 4. Fill in required information, following the next buttons
 
+You don't seem to need to specify the approver (or use the glitch search tool). Just click next and it should default to your manager.
+
 
